@@ -1,0 +1,33 @@
+Single-Word Queries
+1) liberalism
+2) conservatism
+3) socialism
+4) marxism
+5) capitalism
+6) feminism
+7) nationalism
+8) anarchism
+9) environmentalism
+10) populism
+
+
+
+Multi-Word Queries
+1) political ideology
+2) economic ideologies
+3) liberal values
+4) socialist movements
+5) conservative beliefs
+6) feminist theory
+7) radical left ideology
+8) class struggle politics
+9) green party principles
+10) individual freedom philosophy
+
+
+Conceptual Phrases
+1) differences between liberalism and conservatism
+2) history of socialism in Europe
+3) core beliefs of anarchism
+4) modern feminist movements
+5) impact of ideologies on democracy
